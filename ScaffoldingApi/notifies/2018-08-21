@@ -1,0 +1,49 @@
+
+
+14-20-41
+И.Р. Сафиуллин		5
+
+14-34-44
+T.T. TESTOV		https://medium.com/@priyeshp18/push-notifications-between-ionic-2-3-apps-using-fcm-d3971b0120ce
+
+14-35-41
+123		123123
+
+14-37-15
+dssds		123123
+
+14-37-51
+123		123
+
+14-59-24
+И.Р. Сафиуллин		Сделай мне уведомление
+
+15-00-05
+T.T. TESTOV		Тыркни туда
+
+15-02-04
+И.Р. Сафиуллин		rfrjt
+
+15-03-44
+И.Р. Сафиуллин		каакое
+
+15-48-36
+И.Р. Сафиуллин		{"notification":{"title":"?.?. ?????????","body":"gyhj","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+15-50-45
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"jkl","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+15-51-53
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"6756","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+15-52-21
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"<i><i class=\"fas fa-image\"></i> Изображение</i>","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+15-52-48
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"<i><i class=\"fas fa-file\"></i> Файл</i>","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+16-04-30
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"спустись","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+16-04-40
+И.Р. Сафиуллин		{"notification":{"title":"И.Р. Сафиуллин","body":"Ага","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"102"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}

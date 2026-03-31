@@ -1,0 +1,11 @@
+wsss/
+sms/
+errors/
+notifies/
+.vs/
+.hg/
+App_Data/
+DTPages/
+logs/
+syntax: glob
+log.json

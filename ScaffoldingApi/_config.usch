@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<settings>
+	<ConStr>Data Source=.\SQLEXPRESS;AttachDbFilename='|DataDirectory|\SCAFFOLDING.mdf';Integrated Security=True;MultipleActiveResultSets=True</ConStr>
+  <PGConStr>Host=10.11.13.49;Username=postgres;Password=password;Database=scaffolding</PGConStr>
+  <FileStorage>D:/SCAFFOLDING_ATTACHES</FileStorage>
+	<WebSocketPort>10081</WebSocketPort>
+  <WebSocketSSLPort>10086</WebSocketSSLPort>
+	<UseNotify>0</UseNotify> 
+</settings>

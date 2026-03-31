@@ -1,0 +1,32 @@
+﻿{
+  "conStr": "Data Source=.\\\\SQLEXPRESS;AttachDbFilename='|DataDirectory|\\\\SCAFFOLDING.mdf';Integrated Security=True;MultipleActiveResultSets=True",
+  "fileStorage": "D:/SCAFFOLDING_ATTACHES",
+  "wsPort": "11186",
+  "wssPort": "12017",
+  "UseNotify": "0",
+
+  "db_host": "m14-chat.hq.corp.mmk.chel.su",
+  "db_user": "postgres",
+  "db_pass": "password",
+  "db_name": "scaffolding",
+  
+    "userName": "svc_user80395218-0",
+    "password": "8PoffwWvBoMhrkE9",
+    "domain": "hq",
+    "url": "https://mail.mmk.ru/EWS/Exchange.asmx",
+    "mail": "scaffolding@usc-service.ru",
+    "nameFolderJCL": "жцл",
+	"nameFolderError": "Error",
+    "email": "Belousov.SA@rmk.mmk.ru,doyun.vg@usc-service.ru,Tarasov.AV@usc-service.ru", 
+    "keyemail": "688,433,728",
+    "keyTrue": "ДА,да,Да,yes,Yes,YES,lf,Lf,LF,Согласовано,согласовано",
+    "keyFalse": "НЕТ,Нет,нет,не,НЕ,Не,no,NO,No,ytn,Ytn,YTN",
+  
+  "autoVerification": "false",
+    "autoVerificationID": 443,
+    "autoVerificationText": "Автозаполнение. Согласно протоколу 29.03.2023 по №ОСК ГИ-06/029 пункт 2",
+    "autoVerificationBegin": "4/1/2023 9:00:01 AM",
+    "autoVerificationEnd": "4/2/2023 0:00:01 AM",
+  
+  "admin_pass": "PA@ROL_!" 
+}

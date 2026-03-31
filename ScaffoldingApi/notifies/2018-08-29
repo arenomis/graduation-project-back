@@ -1,0 +1,34 @@
+
+
+08-03-06
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-04-31
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-23-55
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-28-56
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-30-36
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-35-18
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-36-42
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-40-43
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-09-15
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+14-30-58
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+14-36-16
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}

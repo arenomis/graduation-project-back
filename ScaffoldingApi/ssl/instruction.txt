@@ -1,0 +1,13 @@
+# CA для корневой подписи 
+genrsa -out rootCA.key 4096
+req -config "D:\GnuWin32\share\openssl.cnf" -x509 -new -key rootCA.key -days 365 -out rootCA.crt
+
+# Ключ и сертификат для "сайта"
+genrsa -out chat49.key 4096
+req -config "D:\GnuWin32\share\openssl.cnf" -new -key chat49.key -out chat49.csr
+
+# Подпись
+x509 -req -in chat49.csr -CA rootCA.crt -CAkey rootCA.key -CAcreateserial -out chat49.crt -days 365
+
+# Формирование pfx для iis
+pkcs12 -export -out chat49.pfx -inkey chat49.key -in chat49.crt

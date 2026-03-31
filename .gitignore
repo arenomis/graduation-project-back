@@ -1,0 +1,10 @@
+~hg/
+.vs/
+packages/
+ScaffoldingApi/bin/
+ScaffoldingApi/logs/
+ScaffoldingApi/obj/
+ScaffoldingApi/errors/
+ScaffoldingApi/sms/
+ScaffoldingApi/wsss/
+*.log

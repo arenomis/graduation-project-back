@@ -1,0 +1,689 @@
+html,
+body,
+.main,
+.app-wrapper,
+.app-container,
+.content {
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    font-family: sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.schema {
+    width: fit-content;
+    position: relative;
+}
+
+.layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+    .layer.layer-pins {
+        pointer-events: none;
+    }
+
+body {
+    overflow: hidden;
+}
+
+.hidden {
+    opacity: 0 !important;
+    pointer-events: none;
+}
+
+#logout-btn {
+    padding: 5px 12px;
+    opacity: .4;
+    font-size: 0.9em;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+
+.modal-wrapper {
+    transition: .2s ease-in-out;
+    opacity: 1;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    bottom: 20px;
+    z-index: 10;
+}
+
+.display_none {
+    display: none;
+}
+
+.hidden .modal {
+    margin-left: -400px;
+}
+
+.modal {
+    position: relative;
+    z-index: 1;
+    width: 400px;
+    height: 100%;
+    transition: .2s ease-in-out;
+    border: 1px solid #e2e2e2;
+    overflow: hidden;
+    background: #fff;
+    left: 0;
+    border-radius: 3px;
+}
+
+.modal-header {
+    padding: 22px 15px 22px 55px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #ececec;
+}
+
+.modal-body {
+    padding: 30px 30px 20px;
+    background-color: #fff;
+}
+
+.modal input:not([type="checkbox"]) {
+    width: 100%;
+    margin-bottom: 10px;
+}
+#messages label {
+    text-align: left;
+    display: block;
+    border-bottom: 1px solid #ccc;
+    padding: 20px 0 10px;
+    margin-bottom: 20px;
+}
+
+div#messages {
+    height: calc(100% - 63px);
+    overflow: auto;
+    max-height: 100%;
+}
+
+.modal input:last-child {
+    margin-bottom: 0;
+}
+
+.modal input[type="text"] {
+    padding: 10px;
+    border-radius: 4px;
+    border-color: #d6d6d6 !important;
+    border-width: 1px;
+}
+
+.modal button {
+    padding: 4px 10px;
+}
+
+.modal-controls {
+    background-color: #fff;
+    padding: 0 30px 20px;
+    text-align: right;
+}
+
+b {
+    position: absolute;
+    cursor: pointer;
+    /* background: rgba(14, 218, 31, 0.28); */
+    /* border: 2px dashed rgba(3, 138, 16, 0.21); */
+}
+
+    b:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+        border: 2px dashed rgba(3, 138, 16, 0.21);
+    }
+
+p {
+    position: absolute;
+    background: currentColor;
+    width: 10px;
+    height: 10px;
+    text-align: center;
+    line-height: 1.4;
+    border-radius: 50%;
+    z-index: 1;
+    cursor: pointer;
+    transition: margin-top 0.1s cubic-bezier(0.35, -0.59, 0.44, 1.91), opacity 0.1s ease-in-out;
+    margin-top: 0;
+    color: #ff2c2c;
+}
+
+    p.hidden {
+        margin-top: -10px;
+    }
+
+.modal p {
+    pointer-events: all;
+}
+
+p:before {
+    content: '';
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 10px 5px 0 5px;
+    border-color: currentColor transparent transparent transparent;
+    position: absolute;
+    left: 0px;
+    top: 6px;
+    z-index: -1;
+}
+
+
+p.yellow {
+    color: #ffff00;
+}
+
+p.green {
+    color: #29ff11;
+}
+
+p.blue {
+    color: #5e5ee6;
+}
+
+p.inactive {
+    color: #d2d2d2;
+}
+
+
+a.close-modal {
+    float: right;
+    text-decoration: none;
+    color: #777777;
+}
+
+.chat {
+    position: absolute;
+    top: 94px;
+    left: 174px;
+    background: #ffffff;
+    padding: 15px;
+    max-width: 300px;
+    font-size: 0.8em;
+    box-shadow: 2px 2px 20px 3px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    border-radius: 4px;
+    height: 70%;
+}
+
+.time {
+    display: none;
+}
+
+.text {
+    display: inline-block;
+    width: 100%;
+}
+
+.clearfix:after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 10px;
+    height: 100%;
+}
+
+.right-container {
+    width: 90%;
+    float: left;
+}
+
+.message {
+    position: relative;
+    margin-bottom: 8px;
+    /* padding: 5px;
+    background: #dcf5ff;
+    border-radius: 4px;
+    border-color: hsla(197, 100%, 86%, 1);
+    border-width: 0 0 1px 1px;
+    border-style: solid; */
+}
+
+    .message img {
+        max-width: 100%;
+    }
+
+    .message a {
+        width: 100%;
+        display: inline-block;
+        padding: 4px 20px;
+        font-style: normal;
+        border-radius: 4px;
+        color: #5a73f1;
+        font-size: 17px;
+        text-decoration: none;
+    }
+
+#scaffolding_name_header {
+    display: inline;
+}
+
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.25);
+    z-index: 1;
+}
+
+.editing #pins {
+    pointer-events: none;
+}
+
+#modal-wrapper .controls {
+    width: 10%;
+    vertical-align: top;
+    color: #656565;
+    float: left;
+    margin-left: -10px;
+    margin-right: 10px;
+}
+
+#modal-wrapper .control {
+    border: 1px solid #e0e0e0;
+    width: 30px;
+    height: 30px;
+    border-radius: 3px;
+    text-align: center;
+    line-height: 1.4;
+    font-size: 1.6em;
+    margin-bottom: 5px;
+}
+
+.gray-gradient {
+    /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ededed+0,c4c4c4+100 */
+    background: #ededed;
+    /* Old browsers */
+    background: -moz-linear-gradient(top, #ededed 0%, #dddddd 100%);
+    /* FF3.6-15 */
+    background: -webkit-linear-gradient(top, #ededed 0%, #dddddd 100%);
+    /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to bottom, #ededed 0%, #dddddd 100%);
+    /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ededed', endColorstr='#dddddd', GradientType=0);
+    /* IE6-9 */
+}
+
+    .gray-gradient:hover {
+        /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ededed+0,c4c4c4+100 */
+        background: #ffffff;
+        /* Old browsers */
+        background: -moz-linear-gradient(top, #ffffff 0%, #ededed 100%);
+        /* FF3.6-15 */
+        background: -webkit-linear-gradient(top, #ffffff 0%, #ededed 100%);
+        /* Chrome10-25,Safari5.1-6 */
+        background: linear-gradient(to bottom, #ffffff 0%, #ededed 100%);
+        /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff', endColorstr='#ededed', GradientType=0);
+        /* IE6-9 */
+    }
+
+    .gray-gradient:active {
+        /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#ededed+0,c4c4c4+100 */
+        background: #ededed;
+        /* Old browsers */
+        background: -moz-linear-gradient(top, #ededed 0%, #ffffff 100%);
+        /* FF3.6-15 */
+        background: -webkit-linear-gradient(top, #ededed 0%, #ffffff 100%);
+        /* Chrome10-25,Safari5.1-6 */
+        background: linear-gradient(to bottom, #ededed 0%, #ffffff 100%);
+        /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ededed', endColorstr='#ffffff', GradientType=0);
+        /* IE6-9 */
+    }
+
+.thin-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* Track */
+
+.thin-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+/* Handle */
+
+.thin-scrollbar::-webkit-scrollbar-thumb {
+    background: #d0d0d0;
+    border-radius: 10px;
+}
+
+    /* Handle on hover */
+
+    .thin-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #989898;
+    }
+
+.hidden-file-input {
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    float: left;
+}
+
+#grid {
+    position: absolute;
+    top: 0;
+    opacity: 0;
+}
+
+    #grid svg {
+        position: absolute;
+        left: 0;
+        top: 0;
+        /* pointer-events: none; */
+    }
+
+#pins-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#pins {
+    position: relative;
+    top: -17px;
+    left: -5px;
+}
+
+svg line {
+    stroke-width: 1px;
+}
+
+.app-container {
+    background: #e3ecff;
+}
+
+.controls {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+    .controls > * {
+        float: right;
+    }
+
+.btn {
+    text-decoration: none;
+    padding: 4px 5px;
+    cursor: pointer;
+    display: inline-block;
+    color: #000;
+    border: 1px solid #d8d8d8;
+}
+
+    .btn + .btn {
+        margin-left: -1px;
+    }
+
+.controls a {
+    background: #272727;
+    color: #fff;
+    border-radius: 60px;
+    padding: 10px 20px;
+    margin: 10px 10px 10px 0px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+    .controls a.active {
+        background: #ff1c1c;
+    }
+
+.btn-group a {
+    border-radius: none;
+    float: left;
+}
+
+    .btn-group a:first-child {
+        margin-right: 0;
+        border-radius: 60px 0 0 60px;
+    }
+
+    .btn-group a:last-child {
+        margin-left: 0;
+        border-radius: 0 60px 60px 0;
+    }
+
+.controls a.active:hover {
+    background: #c51313;
+}
+
+.controls a:hover {
+    background: #000;
+}
+
+
+.editing #grid svg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: crosshair;
+}
+
+#files {
+    margin-top: 20px;
+    max-height: 250px;
+    overflow: auto;
+}
+
+    #files .file {
+        background: #e3e3ff;
+        margin-bottom: 1px;
+        padding: 8px 10px;
+        border-width: 0 0 1px 1px;
+        border-color: hsla(240, 100%, 88%, 1);
+        font-size: 0.8em;
+    }
+
+img.schema-back {
+    display: block;
+    position: relative;
+}
+
+img.schema-back-scale {
+    position: absolute;
+    top: 15px;
+    opacity: 0;
+    left: -142px;
+    transform: scale(.5);
+}
+
+img.schema-back-scale2 {
+    position: absolute;
+    top: 204px;
+    opacity: 0;
+    left: -606px;
+    transform: scale(.125);
+}
+
+.map1,
+.map2,
+.map3,
+.map4,
+.map__,
+.map___ {
+    /* display: none; */
+    position: absolute;
+}
+
+.map1 {
+    top: 0px;
+    left: -135px;
+}
+
+.map2 {
+    top: 1404px;
+    left: -296px;
+}
+
+.map3 {
+    top: 2708px;
+    left: -189px;
+} 
+
+.map4 {
+    top: 5069px;
+    left: 2070px;
+}
+.map5 {
+    /* opacity: 0; */
+    position: absolute;
+    -webkit-transform: scale(0.283, 0.281);
+    transform: scale(0.849, 0.843);
+    left: 103px;
+    top: -125px;
+    opacity: 1;
+}
+.map__ {
+    display: none;
+    top: 2364px;
+    left: 581px;
+}
+
+.map___ {
+    display: none;
+    top: 1546.1px;
+    left: 3px;
+}
+
+#grid {
+    opacity: 0 !important;
+}
+/* #workspace {
+    display: none;
+    position: absolute;
+    top: -2000px;
+    left: -500px;
+    width: 5400px;
+    height: 7100px;
+    border: 5px solid;
+    z-index: 1;
+} */
+/* 
+#map{
+    
+    width: 5400px;
+    height: 7100px;
+
+    border: 1px solid;
+} */
+
+
+div#login-page {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ececec;
+    overflow: hidden;
+}
+
+.login-form {
+    width: 300px;
+    margin: 90px auto;
+    background: #c7cbfb;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.18);
+}
+
+    .login-form > * {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 9px;
+    }
+
+        .login-form > *:last-child {
+            margin-bottom: 0;
+        }
+
+div#svgResult {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#gridOverlay {
+    position: absolute;
+    top: -306px;
+    left: -510px;
+    width: 5300px;
+    height: 6960px;
+    background: url('/assets/img/grid.svg');
+    opacity: 0;
+}
+
+.file-delete-btn {
+    color: #f00;
+    font-size: 0.8em;
+    float: right;
+    cursor: pointer;
+    background: #ffc2c2;
+    border-radius: 4px;
+    padding: 4px;
+    display: block;
+    position: relative;
+    top: -20px;
+    width: 23px;
+    z-index: 1;
+    text-align: center;
+}
+
+.delete-sc-btn {
+    background: #ff8c8c;
+    color: #fff;
+    border-radius: 4px;
+    padding: 5px;
+    display: inline-block;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    cursor: pointer;
+}
+#filter {
+    position: absolute;
+    top: 0;
+    left: 10px;
+    background: #272727;
+    color: #fff;
+    border-radius: 60px;
+    padding: 10px 20px;
+    margin: 10px 10px 10px 0px;
+    cursor: pointer;
+}

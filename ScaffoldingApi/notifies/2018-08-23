@@ -1,0 +1,154 @@
+
+
+00-03-53
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;16721 мс&#39;. Время :&#39;00:03:57&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+00-09-10
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;0 мс&#39;. Время :&#39;00:09:13&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+01-13-22
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;01:13:25&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+01-18-40
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;01:18:43&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+01-53-25
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;10787 мс&#39;. Время :&#39;01:53:29&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+01-58-44
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;01:58:47&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+02-14-49
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;13091 мс&#39;. Время :&#39;02:14:52&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+02-20-07
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;02:20:11&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+03-10-53
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;10248 мс&#39;. Время :&#39;03:10:57&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+03-16-11
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;0 мс&#39;. Время :&#39;03:16:15&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+04-08-17
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;10697 мс&#39;. Время :&#39;04:08:21&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+04-13-36
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;71 мс&#39;. Время :&#39;04:13:39&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+05-12-03
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;11464 мс&#39;. Время :&#39;05:12:07&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+05-17-22
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;05:17:26&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+05-49-49
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;05:49:53&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+05-55-08
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;0 мс&#39;. Время :&#39;05:55:12&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+06-05-20
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;19507 мс&#39;. Время :&#39;06:05:24&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+06-10-36
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;0 мс&#39;. Время :&#39;06:10:40&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+07-44-37
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;webserver лпц-10&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;07:44:41&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+07-48-50
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;webserver лпц-10&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;07:48:55&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-16-57
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;11146 мс&#39;. Время :&#39;08:17:01&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-22-16
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;13 мс&#39;. Время :&#39;08:22:21&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-38-03
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;15008 мс&#39;. Время :&#39;08:38:08&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-43-22
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;0 мс&#39;. Время :&#39;08:43:26&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-04-15
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;09:04:19&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-07-25
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;-100 мс&#39;. Время :&#39;09:07:29&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-09-33
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;09:09:37&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-11-32
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : <i><i class=\"fas fa-image\"></i> Изображение</i>","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/10","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-12-29
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;3 мс&#39;. Время :&#39;09:12:33&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-43-02
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Диаграмма событий 62.37&#39;. Значение : &#39;-100 мс&#39;. Время :&#39;09:43:06&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-46-55
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;webserver 62.37:90&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;09:46:59&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-48-20
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Диаграмма событий 62.37&#39;. Значение : &#39;4 мс&#39;. Время :&#39;09:48:24&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+09-52-13
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;webserver 62.37:90&#39;. Значение : &#39;1 мс&#39;. Время :&#39;09:52:17&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-07-35
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;10:07:39&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-12-55
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;3 мс&#39;. Время :&#39;10:12:59&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-18-16
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;10:18:20&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-23-18
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;5 мс&#39;. Время :&#39;10:23:22&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-28-20
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;10:28:24&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-33-40
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;8 мс&#39;. Время :&#39;10:33:44&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-40-02
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;10:40:07&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-45-07
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер лпц-11&#39;. Значение : &#39;3 мс&#39;. Время :&#39;10:45:11&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-08-38
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер Доменный&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;11:08:43&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-08-38
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;webserver Доменный&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;11:08:43&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-11-53
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер Сортовой&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;11:11:58&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-13-57
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер Доменный&#39;. Значение : &#39;17 мс&#39;. Время :&#39;11:14:01&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-13-57
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;webserver Доменный&#39;. Значение : &#39;5 мс&#39;. Время :&#39;11:14:01&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-17-08
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер Сортовой&#39;. Значение : &#39;11 мс&#39;. Время :&#39;11:17:12&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-23-27
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Аварийное состояние параметра &#39;Интергационный сервер Сортовой&#39;. Значение : &#39;-50 мс&#39;. Время :&#39;11:23:32&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-28-48
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Интергационный сервер Сортовой&#39;. Значение : &#39;10 мс&#39;. Время :&#39;11:28:53&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-41-14
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Предупредительное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;12758 мс&#39;. Время :&#39;11:41:18&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-46-31
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Нормальное состояние параметра &#39;Кеш ТОиРа 62.37&#39;. Значение : &#39;1 мс&#39;. Время :&#39;11:46:36&#39;","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}

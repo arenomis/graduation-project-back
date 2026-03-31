@@ -1,0 +1,1601 @@
+{
+    "scenarios": {
+        "main": {
+            "start_step": "mounted",
+            "steps": {
+                "mounted": {
+                    "name": "В эксплуатации",
+                    "action_name": "Запустить в эксплуатацию",
+                    "next": [ "dismantled" ],
+                    "order": 100,
+                    "fields": {
+                        "name": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Название работы"
+                        },
+                        "customer": {
+                            "order": 200,
+                            "type": "custom/customerSelect",
+                            "name": "Заказчик",
+                            "filter": "options"
+                        },
+                        "exploitation": {
+                            "order": 250,
+                            "type": "custom/customerSelect",
+                            "name": "Эксплуатация",
+                            "filter": "options"
+                        },
+                        "type": {
+                            "order": 300,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            }
+                        },
+                        "shop": {
+                            "order": 400,
+                            "type": "custom/customerSelect",
+                            "name": "Цех",
+                            "filter": "options"
+                        },
+                        "equipment": {
+                            "order": 500,
+                            "type": "text",
+                            "name": "Оборудование",
+                            "required": true
+                        },
+                        "axes": {
+                            "order": 600,
+                            "type": "text",
+                            "name": "Оси"
+                        },
+                        "row": {
+                            "order": 700,
+                            "type": "text",
+                            "name": "Ряд"
+                        },
+                        "square": {
+                            "order": 800,
+                            "type": "text/number",
+                            "name": "Площадь, м²"
+                        },
+                        "height": {
+                            "order": 900,
+                            "type": "text/number",
+                            "name": "Отметка, м"
+                        },
+                        "npz": {
+                            "order": 1000,
+                            "type": "text",
+                            "name": "№ПЗ"
+                        },
+                        "mount_date": {
+                            "order": 1200,
+                            "type": "text/date",
+                            "name": "Дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "files": {
+                            "order": 1300,
+                            "type": "file",
+                            "name": "Документы по лесам"
+                        }
+                    }
+                },
+                "dismantled": {
+                    "name": "Демонтирован",
+                    "action_name": "Демонтировать леса",
+                    "order": 200,
+                    "fields": {
+                        "dismantling_date": {
+                            "order": 500,
+                            "type": "text/date",
+                            "name": "Дата демонтажа",
+                            "required": true
+                        }
+                    }
+                }
+            }
+        },
+        "full": {
+            "start_step": "mount_request",
+            "steps": {
+                "mount_request": {
+                    "name": "Заявка на монтаж",
+                    "action_name": "Подать заявку на монтаж",
+                    "next": [ "mount_response", "cancel_mount_request", "cancel_admin", "cancel_admin2", "mount_responsei" ],
+                    "order": 100,
+                    "fields": {
+                        "dep": {
+                            "order": 50,
+                            "type": "custom/depSelect",
+                            "name": "Центр обработки",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "name": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Название работы",
+                            "required": true
+                        },
+                        "customer": {
+                            "order": 200,
+                            "type": "custom/customerSelect",
+                            "name": "Заказчик",
+                            "filter": "options",
+                            "required": true
+                        },
+
+                        "priority": {
+                            "order": 250,
+                            "type": "select",
+                            "name": "Срочность",
+                            "selected": "1",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Обычная" },
+                                "2": { "label": "Срочно" },
+                                "3": { "label": "Аварийно" }
+                            },
+                            "required": true
+                        },
+                        "request_date": {
+                            "order": 300,
+                            "type": "text/date",
+                            "name": "Требуемая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_time": {
+                            "order": 310,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания монтажа"
+                        },
+                        "request_demont_date": {
+                            "order": 350,
+                            "type": "text/date",
+                            "name": "Планируемая дата демонтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_demont_time": {
+                            "order": 360,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания демонтажа"
+                        },
+                        "npz": {
+                            "order": 400,
+                            "type": "custom/datalistZVR",
+                            "name": "№ЗВР",
+                            "required": true
+
+
+                        },
+                        "shop": {
+                            "order": 500,
+                            "type": "custom/customerSelect",
+                            "name": "Цех",
+                            "group_open": "Место монтажа",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "equipment": {
+                            "order": 600,
+                            "type": "text",
+                            "name": "Оборудование",
+                            "required": true
+                        },
+                        "height": {
+                            "order": 650,
+                            "type": "text/number",
+                            "name": "Отметка, нахождения площадки пр-ва работ, м",
+                            "required": true
+                        },
+                        "axes": {
+                            "order": 700,
+                            "type": "text",
+                            "name": "Оси"
+                        },
+                        "row": {
+                            "order": 800,
+                            "type": "text",
+                            "name": "Ряд"
+                        },
+                        "mount_place_photo": {
+                            "order": 850,
+                            "type": "file",
+                            "name": "Фото места для монтажа",
+                            "group_close": true
+                        },
+                        "type": {
+                            "order": 900,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "square": {
+                            "order": 1000,
+                            "type": "text/number",
+                            "name": "Площадь, м²",
+                            "required": true
+                        },
+                        "contacts": {
+                            "order": 1200,
+                            "type": "text",
+                            "name": "Контактные данные",
+                            "required": true
+                        },
+						"ppr": {
+                            "order": 1300,
+                            "type": "file",
+                            "name": "ППР/Технологическая карта"
+                        },
+                        "pkd": {
+                            "order": 1400,
+                            "type": "file",
+                            "name": "ПКД"
+                        }
+                    }
+                },
+                "mount_response": {
+                    "name": "Заявка на монтаж обработана",
+                    "action_name": "Обработать заявку для инвентарных лесов",
+                    "next": [ "mounted", "request_cancel_mount", "cancel_mount_request", "cancel_admin" ],
+                    "order": 200,
+
+                    "fields": {
+                        "planned_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Планируемая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "type": {
+                            "order": 200,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 250,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "ppr": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+                "mounted": {
+                    "name": "В эксплуатации",
+                    "action_name": "Запустить в эксплуатацию",
+                    "next": [ "accept_square", "cancel_admin" ],
+                    "order": 300,
+
+                    "fields": {
+                        "mount_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "square": {
+                            "order": 150,
+                            "type": "text/number",
+                            "name": "Фактическая площадь, м²",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "transfer_act": {
+                            "order": 250,
+                            "type": "file",
+                            "name": "Акт приема-передачи"
+                        },
+                        "mount_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото смонтированных лесов"
+                        },
+                        "test_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт испытания"
+                        },
+                        "completion_act": {
+                            "order": 600,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        }
+                    }
+                },
+                "accept_square": {
+                    "name": "Подтверждена площадь лесов",
+                    "action_name": "Подтвердить площадь",
+                    "next": [ "dismant_request", "cancel_admin" ],
+                    "order": 320,
+                    "fields": {
+                        "square": {
+                            "order": 150,
+                            "type": "text/number",
+                            "name": "Фактическая площадь, м?",
+                            "required": true
+                        }
+                    }
+                },
+                "dismant_request": {
+                    "name": "Заявка на демонтаж",
+                    "action_name": "Подать заявку на демонтаж",
+                    "order": 350,
+                    "next": [ "dismant_response", "cancel_admin" ],
+                    "fields": {
+                        "request_dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Требуемая дата демонтажа",
+                            "required": true
+                        },
+                        "sc_photo": {
+                            "disabled": true,
+                            "order": 200,
+                            "type": "file",
+                            "name": "Фото лесов для демонтажа (без посторонних предметов)"
+                        },
+                        "place_photo": {
+                            "disabled": true,
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места для демонтажа"
+                        }
+                    }
+                },
+                "dismant_response": {
+                    "name": "Заявка на демонтаж обработана",
+                    "action_name": "Обработать заявку на демонтаж",
+                    "order": 375,
+                    "next": [ "dismantled", "cancel_admin" ],
+
+                    "fields": {
+                        "planned_dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Планируемая дата демонтажа",
+                            "required": true
+                        },
+                        "ppr": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "ППР"
+                        },
+                        "master": {
+                            "order": 300,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        }
+                    }
+                },
+                "dismantled": {
+                    "name": "Демонтирован",
+                    "action_name": "Демонтировать леса",
+                    "order": 400,
+                    "needCheckDep": true,
+                    "fields": {
+                        "dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата демонтажа",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "dismantled_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места без демонтированных лесов"
+                        },
+                        "completion_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        }
+                    }
+                },
+                "request_cancel_mount": {
+                    "name": "Заявка на отклонение",
+                    "action_name": "Заявка на отклонение",
+                    "order": 524,
+                    "next": [ "cancel_mount_request", "cancel_admin" ],
+                    "fields": {
+                        "request_reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                },
+                "cancel_mount_request": {
+                    "name": "Отклонено",
+                    "action_name": "❌ Отклонить ❌",
+                    "order": 500,
+
+                    "fields": {
+                        "reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                },
+                "cancel_admin": {
+                    "name": "Завершено администратором системы",
+                    "action_name": "Завершить",
+                    "order": 709,
+
+                    "fields": {
+                        "reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                },
+                "cancel_admin2": {
+                    "name": "Согласование неинвентарных  лесов",
+                    "action_name": "Согласование неинвентарные  лесов",
+                    "order": 564,
+                    "next": [ "request_cancel_mount", "cancel_admin3", "cancel_admin4", "cancel_admin" ],
+                    "fields": {
+                        "request_reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина",
+                            "required": true
+                        }
+                    }
+                },
+                "cancel_admin3": {
+                    "name": "Заявка согласована на неинвентарные леса",
+                    "action_name": " Согласована",
+                    "order": 574,
+                    "next": [ "request_cancel_mount", "mount_responsen", "cancel_admin" ],
+                    "fields": {
+                        "request_reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Комментарий"
+                        }
+                    }
+                },
+                "cancel_admin4": {
+                    "name": "Заявка не согласована на неинвентарные леса",
+                    "action_name": "❌ Не согласована",
+                    "order": 584,
+                    "next": [ "request_cancel_mount", "mount_responsei", "cancel_admin2", "cancel_admin" ],
+                    "fields": {
+                        "request_reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения"
+                        }
+                    }
+                },
+                "mount_responsei": {
+                    "name": "Заявка на монтаж обработана(инвент)",
+                    "action_name": "Обработать заявку для инвент.лесов",
+                    "next": [ "mounted", "request_cancel_mount", "cancel_mount_request", "cancel_admin" ],
+                    "order": 200,
+
+                    "fields": {
+                        "planned_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Планируемая дата монтажа(инвент)",
+                            "required": true
+                        },
+                        "type": {
+                            "order": 200,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "options": {
+
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 250,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "ppr": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+                "mount_responsen": {
+                    "name": "Заявка на монтаж обработана(неинвент)",
+                    "action_name": "Обработать заявку для неинвент.лесов",
+                    "next": [ "mounted", "request_cancel_mount", "cancel_mount_request", "cancel_admin" ],
+                    "order": 200,
+
+                    "fields": {
+                        "planned_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Планируемая дата монтажа(неинвент)",
+                            "required": true
+                        },
+                        "type": {
+                            "order": 200,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 250,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "ppr": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                }
+            }
+        },
+
+        "crao": {
+            "start_step": "mount_request",
+            "steps": {
+                "mount_request": {
+                    "name": "Заявка на монтаж",
+                    "action_name": "Подать заявку на монтаж",
+                    "next": [ "mounted", "cancel_mount_request" ],
+                    "order": 101,
+                    "fields": {
+                        "dep": {
+                            "order": 50,
+                            "type": "custom/depSelect",
+                            "name": "Центр обработки",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "name": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Название работы",
+                            "required": true
+                        },
+                        "customer": {
+                            "order": 200,
+                            "type": "custom/customerSelect",
+                            "name": "Заказчик",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "priority": {
+                            "order": 250,
+                            "type": "select",
+                            "name": "Срочность",
+                            "selected": "1",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Обычная" },
+                                "2": { "label": "Срочно" },
+                                "3": { "label": "Аварийно" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 280,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "request_date": {
+                            "order": 300,
+                            "type": "text/date",
+                            "name": "Требуемая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_time": {
+                            "order": 310,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания монтажа"
+                        },
+                        "request_demont_date": {
+                            "order": 350,
+                            "type": "text/date",
+                            "name": "Планируемая дата демонтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_demont_time": {
+                            "order": 360,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания демонтажа"
+                        },
+                        "npz": {
+                            "order": 400,
+                            "type": "custom/datalistZVR",
+                            "name": "№ЗВР",
+                            "required": true
+                        },
+                        "shop": {
+                            "order": 500,
+                            "type": "custom/customerSelect",
+                            "name": "Цех",
+                            "group_open": "Место монтажа",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "equipment": {
+                            "order": 600,
+                            "type": "text",
+                            "name": "Оборудование",
+                            "required": true
+                        },
+                        "height": {
+                            "order": 650,
+                            "type": "text/number",
+                            "name": "Отметка, нахождения площадки пр-ва работ, м",
+                            "required": true
+                        },
+                        "axes": {
+                            "order": 700,
+                            "type": "text",
+                            "name": "Оси"
+                        },
+                        "row": {
+                            "order": 800,
+                            "type": "text",
+                            "name": "Ряд"
+                        },
+                        "mount_place_photo": {
+                            "order": 850,
+                            "type": "file",
+                            "name": "Фото места для монтажа",
+                            "group_close": true
+                        },
+                        "type": {
+                            "order": 900,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "square": {
+                            "order": 1000,
+                            "type": "text/number",
+                            "name": "Площадь, м²",
+                            "required": true
+                        },
+                        "contacts": {
+                            "order": 1200,
+                            "type": "text",
+                            "name": "Контактные данные",
+                            "required": true
+                        },
+						"ppr": {
+                            "order": 1300,
+                            "type": "file",
+                            "name": "ППР/Технологическая карта"
+                        },
+                        "pkd": {
+                            "order": 1400,
+                            "type": "file",
+                            "name": "ПКД"
+                        }
+                    }
+                },
+
+                "mounted": {
+                    "name": "В эксплуатации",
+                    "action_name": "Запустить в эксплуатацию",
+                    "next": [ "dismant_request" ],
+                    "order": 301,
+                    "fields": {
+                        "mount_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "square": {
+                            "order": 150,
+                            "type": "text/number",
+                            "name": "Фактическая площадь, м²",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "transfer_act": {
+                            "order": 250,
+                            "type": "file",
+                            "name": "Акт приема-передачи"
+                        },
+                        "mount_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото смонтированных лесов"
+                        },
+                        "test_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт испытания"
+                        },
+                        "completion_act": {
+                            "order": 600,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "dismant_request": {
+                    "name": "Заявка на демонтаж",
+                    "action_name": "Подать заявку на демонтаж",
+                    "order": 351,
+                    "next": [ "dismantled" ],
+                    "fields": {
+                        "request_dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Требуемая дата демонтажа",
+                            "required": true
+                        },
+                        "master": {
+                            "order": 150,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "sc_photo": {
+                            "disabled": true,
+                            "order": 200,
+                            "type": "file",
+                            "name": "Фото лесов для демонтажа (без посторонних предметов)"
+                        },
+                        "place_photo": {
+                            "disabled": true,
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места для демонтажа"
+                        }
+                    }
+                },
+
+                "dismantled": {
+                    "name": "Демонтирован",
+                    "action_name": "Демонтировать леса",
+                    "order": 401,
+
+                    "fields": {
+                        "dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата демонтажа",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "dismantled_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места без демонтированных лесов"
+                        },
+                        "completion_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "cancel_mount_request": {
+                    "name": "Отклонено",
+                    "action_name": "❌ Отклонить ❌",
+                    "order": 501,
+
+                    "fields": {
+                        "reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                }
+            }
+        },
+        "krmc": {
+            "start_step": "mount_request",
+            "steps": {
+                "mount_request": {
+                    "name": "Заявка на монтаж",
+                    "action_name": "Подать заявку на монтаж",
+                    "next": [ "mounted", "cancel_mount_request" ],
+                    "order": 101,
+                    "fields": {
+                        "dep": {
+                            "order": 50,
+                            "type": "custom/depSelect",
+                            "name": "Центр обработки",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "name": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Название работы",
+                            "required": true
+                        },
+                        "customer": {
+                            "order": 200,
+                            "type": "custom/customerSelect",
+                            "name": "Заказчик",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "priority": {
+                            "order": 250,
+                            "type": "select",
+                            "name": "Срочность",
+                            "selected": "1",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Обычная" },
+                                "2": { "label": "Срочно" },
+                                "3": { "label": "Аварийно" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 280,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "request_date": {
+                            "order": 300,
+                            "type": "text/date",
+                            "name": "Требуемая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_time": {
+                            "order": 310,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания монтажа"
+                        },
+                        "request_demont_date": {
+                            "order": 350,
+                            "type": "text/date",
+                            "name": "Планируемая дата демонтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_demont_time": {
+                            "order": 360,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания демонтажа"
+                        },
+                        "npz": {
+                            "order": 400,
+                            "type": "custom/datalistZVR",
+                            "name": "№ЗВР",
+                            "required": true
+                        },
+                        "shop": {
+                            "order": 500,
+                            "type": "custom/customerSelect",
+                            "name": "Цех",
+                            "group_open": "Место монтажа",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "equipment": {
+                            "order": 600,
+                            "type": "text",
+                            "name": "Оборудование",
+                            "required": true
+                        },
+                        "height": {
+                            "order": 650,
+                            "type": "text/number",
+                            "name": "Отметка, нахождения площадки пр-ва работ, м",
+                            "required": true
+                        },
+                        "axes": {
+                            "order": 700,
+                            "type": "text",
+                            "name": "Оси"
+                        },
+                        "row": {
+                            "order": 800,
+                            "type": "text",
+                            "name": "Ряд"
+                        },
+                        "mount_place_photo": {
+                            "order": 850,
+                            "type": "file",
+                            "name": "Фото места для монтажа",
+                            "group_close": true
+                        },
+                        "type": {
+                            "order": 900,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "square": {
+                            "order": 1000,
+                            "type": "text/number",
+                            "name": "Площадь, м²",
+                            "required": true
+                        },
+                        "contacts": {
+                            "order": 1200,
+                            "type": "text",
+                            "name": "Контактные данные",
+                            "required": true
+                        },
+						"ppr": {
+                            "order": 1300,
+                            "type": "file",
+                            "name": "ППР/Технологическая карта"
+                        },
+                        "pkd": {
+                            "order": 1400,
+                            "type": "file",
+                            "name": "ПКД"
+                        }
+                    }
+                },
+
+                "mounted": {
+                    "name": "В эксплуатации",
+                    "action_name": "Запустить в эксплуатацию",
+                    "next": [ "dismant_request" ],
+                    "order": 301,
+                    "fields": {
+                        "mount_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "square": {
+                            "order": 150,
+                            "type": "text/number",
+                            "name": "Фактическая площадь, м²",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "transfer_act": {
+                            "order": 250,
+                            "type": "file",
+                            "name": "Акт приема-передачи"
+                        },
+                        "mount_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото смонтированных лесов"
+                        },
+                        "test_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт испытания"
+                        },
+                        "completion_act": {
+                            "order": 600,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "dismant_request": {
+                    "name": "Заявка на демонтаж",
+                    "action_name": "Подать заявку на демонтаж",
+                    "order": 351,
+                    "next": [ "dismantled" ],
+                    "fields": {
+                        "request_dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Требуемая дата демонтажа",
+                            "required": true
+                        },
+                        "master": {
+                            "order": 150,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "sc_photo": {
+                            "disabled": true,
+                            "order": 200,
+                            "type": "file",
+                            "name": "Фото лесов для демонтажа (без посторонних предметов)"
+                        },
+                        "place_photo": {
+                            "disabled": true,
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места для демонтажа"
+                        }
+                    }
+                },
+
+                "dismantled": {
+                    "name": "Демонтирован",
+                    "action_name": "Демонтировать леса",
+                    "order": 401,
+
+                    "fields": {
+                        "dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата демонтажа",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "dismantled_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места без демонтированных лесов"
+                        },
+                        "completion_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "cancel_mount_request": {
+                    "name": "Отклонено",
+                    "action_name": "❌ Отклонить ❌",
+                    "order": 501,
+
+                    "fields": {
+                        "reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                }
+            }
+        },
+
+        "rsc": {
+            "start_step": "mount_request",
+            "steps": {
+                "mount_request": {
+                    "name": "Заявка на монтаж",
+                    "action_name": "Подать заявку на монтаж",
+                    "next": [ "mounted", "cancel_mount_request" ],
+                    "order": 101,
+                    "fields": {
+                        "dep": {
+                            "order": 50,
+                            "type": "custom/depSelect",
+                            "name": "Центр обработки",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "name": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Название работы",
+                            "required": true
+                        },
+                        "customer": {
+                            "order": 200,
+                            "type": "text",
+                            "name": "Заказчик",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "priority": {
+                            "order": 250,
+                            "type": "select",
+                            "name": "Срочность",
+                            "selected": "1",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Обычная" },
+                                "2": { "label": "Срочно" },
+                                "3": { "label": "Аварийно" }
+                            },
+                            "required": true
+                        },
+                        "master": {
+                            "order": 280,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "request_date": {
+                            "order": 300,
+                            "type": "text/date",
+                            "name": "Требуемая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_time": {
+                            "order": 310,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания монтажа"
+                        },
+                        "request_demont_date": {
+                            "order": 350,
+                            "type": "text/date",
+                            "name": "Планируемая дата демонтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "request_demont_time": {
+                            "order": 360,
+                            "type": "text/time",
+                            "name": "Требуемое время окончания демонтажа"
+                        },
+                        "npzn": {
+                            "order": 400,
+                            "type": "text",
+                            "name": "Номер письма-заявки",
+                            "required": true
+                        },
+                        "npzd": {
+                            "order": 400,
+                            "type": "text/date2",
+                            "name": "Дата рег.письма-заяви",
+                            "required": true
+                        },
+                        "npzf": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Письмо-заявка"
+                        },
+                        "shop": {
+                            "order": 500,
+                            "type": "custom/customerSelect",
+                            "name": "Цех",
+                            "group_open": "Место монтажа",
+                            "filter": "options",
+                            "required": true
+                        },
+                        "equipment": {
+                            "order": 600,
+                            "type": "text",
+                            "name": "Оборудование",
+                            "required": true
+                        },
+                        "height": {
+                            "order": 650,
+                            "type": "text/number",
+                            "name": "Отметка, нахождения площадки пр-ва работ, м",
+                            "required": true
+                        },
+                        "axes": {
+                            "order": 700,
+                            "type": "text",
+                            "name": "Оси"
+                        },
+                        "row": {
+                            "order": 800,
+                            "type": "text",
+                            "name": "Ряд"
+                        },
+                        "mount_place_photo": {
+                            "order": 850,
+                            "type": "file",
+                            "name": "Фото места для монтажа",
+                            "group_close": true
+                        },
+                        "type": {
+                            "order": 900,
+                            "type": "select",
+                            "name": "Тип лесов",
+                            "filter": "options",
+                            "options": {
+                                "1": { "label": "Неинвентарные (одноперильные)" },
+                                "2": { "label": "Неинвентарные (двухперильные)" },
+                                "3": { "label": "Инвентарные" }
+                            },
+                            "required": true
+                        },
+                        "square": {
+                            "order": 1000,
+                            "type": "text/number",
+                            "name": "Площадь, м²",
+                            "required": true
+                        },
+                        "contacts": {
+                            "order": 1200,
+                            "type": "text",
+                            "name": "Контактные данные",
+                            "required": true
+                        },
+						"ppr": {
+                            "order": 1300,
+                            "type": "file",
+                            "name": "ППР/Технологическая карта"
+                        },
+                        "pkd": {
+                            "order": 1400,
+                            "type": "file",
+                            "name": "ПКД"
+                        }
+                    }
+                },
+
+                "mounted": {
+                    "name": "В эксплуатации",
+                    "action_name": "Запустить в эксплуатацию",
+                    "next": [ "dismant_request" ],
+                    "order": 301,
+                    "fields": {
+                        "mount_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата монтажа",
+                            "filter": "date/from_to",
+                            "required": true
+                        },
+                        "square": {
+                            "order": 150,
+                            "type": "text/number",
+                            "name": "Фактическая площадь, м²",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "transfer_act": {
+                            "order": 250,
+                            "type": "file",
+                            "name": "Акт приема-передачи"
+                        },
+                        "mount_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото смонтированных лесов"
+                        },
+                        "test_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт испытания"
+                        },
+                        "completion_act": {
+                            "order": 600,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "dismant_request": {
+                    "name": "Заявка на демонтаж",
+                    "action_name": "Подать заявку на демонтаж",
+                    "order": 351,
+                    "next": [ "dismantled" ],
+                    "fields": {
+                        "request_dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Требуемая дата демонтажа",
+                            "required": true
+                        },
+                        "master": {
+                            "order": 150,
+                            "type": "custom/masterSelect",
+                            "name": "Исполнитель",
+                            "required": true
+                        },
+                        "sc_photo": {
+                            "disabled": true,
+                            "order": 200,
+                            "type": "file",
+                            "name": "Фото лесов для демонтажа (без посторонних предметов)"
+                        },
+                        "place_photo": {
+                            "disabled": true,
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места для демонтажа"
+                        }
+                    }
+                },
+
+                "dismantled": {
+                    "name": "Демонтирован",
+                    "action_name": "Демонтировать леса",
+                    "order": 401,
+
+                    "fields": {
+                        "dismantling_date": {
+                            "order": 100,
+                            "type": "text/date",
+                            "name": "Фактическая дата демонтажа",
+                            "required": true
+                        },
+                        "work_permit": {
+                            "order": 200,
+                            "type": "file",
+                            "name": "Наряд-допуск"
+                        },
+                        "dismantled_photo": {
+                            "order": 300,
+                            "type": "file",
+                            "name": "Фото места без демонтированных лесов"
+                        },
+                        "completion_act": {
+                            "order": 400,
+                            "type": "file",
+                            "name": "Акт выполненных работ"
+                        },
+                        "ppr": {
+                            "order": 700,
+                            "type": "file",
+                            "name": "ППР"
+                        }
+                    }
+                },
+
+                "cancel_mount_request": {
+                    "name": "Отклонено",
+                    "action_name": "❌ Отклонить ❌",
+                    "order": 501,
+
+                    "fields": {
+                        "reason": {
+                            "order": 100,
+                            "type": "text",
+                            "name": "Причина отклонения",
+                            "required": true
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rights": {
+        "main/mounted": "1",
+        "main/dismantled": "2",
+
+        "full/mount_responsei": "1",
+        "full/mount_responsen": "2",
+        "full/mount_request": "3",
+        "full/mount_response": "4",
+        "full/mounted": "5",
+        "full/dismant_request": "6",
+        "full/dismant_response": "7",
+        "full/dismantled": "8",
+        "full/cancel_mount_request": "9",
+        "full/request_cancel_mount": "10",
+        "full/accept_square": "11",
+        "full/cancel_admin": "17",
+        "full/cancel_admin2": "18",
+        "full/cancel_admin3": "29",
+        "full/cancel_admin4": "30",
+
+        "crao/mount_request": "12",
+        "crao/mounted": "13",
+        "crao/dismant_request": "14",
+        "crao/dismantled": "15",
+        "crao/cancel_mount_request": "16",
+
+        "krmc/mount_request": "19",
+        "krmc/mounted": "20",
+        "krmc/dismant_request": "21",
+        "krmc/dismantled": "22",
+        "krmc/cancel_mount_request": "23",
+
+        "rsc/mount_request": "24",
+        "rsc/mounted": "25",
+        "rsc/dismant_request": "26",
+        "rsc/dismantled": "27",
+        "rsc/cancel_mount_request": "28"
+    },
+    "customers": {
+        "4": { "name": "Аглоцех" },
+        "42": { "name": "АТЦ" },
+        "206": { "name": "Газовый цех" },
+        "60": { "name": "Доменный цех" },
+        "651": { "name": "Домнасервис" },
+        "6": { "name": "ДОЦ" },
+        "652": { "name": "ДР" },
+        "646": { "name": "КИПиА" },
+        "208": { "name": "Кислородный цех" },
+        "78": { "name": "ККЦ" },
+        "33": { "name": "Коксовый цех" },
+        "75": { "name": "Копровый цех" },
+        "679": { "name": "КРМЦ-1" },
+        "680": { "name": "КРМЦ-2" },
+        "647": { "name": "КРЦ" },
+        "648": { "name": "КРЦ№1" },
+        "649": { "name": "КРЦ№2" },
+        "681": { "name": "КЭРЦ" },
+        "120": { "name": "ЛПЦ-10" },
+        "121": { "name": "ЛПЦ-11" },
+        "114": { "name": "ЛПЦ-4" },
+        "115": { "name": "ЛПЦ-5" },
+        "118": { "name": "ЛПЦ-8" },
+        "203": { "name": "ПВЭС" },
+        "129": { "name": "ПМП" },
+        "731": { "name": "ПрО" },
+        "655": { "name": "Прокатсервис№1" },
+        "656": { "name": "Прокатсервис№2" },
+        "657": { "name": "Прокатсервис№3" },
+        "658": { "name": "Прокатсервис№4" },
+        "210": { "name": "ПСЦ" },
+        "108": { "name": "ПТЛ" },
+        "664": { "name": "РМЦ" },
+        "3": { "name": "РОФ" },
+        "676": { "name": "РСЦ" },
+        "2": { "name": "Рудник" },
+        "661": { "name": "СлужбаТОвспом.цехов" },
+        "645": { "name": "СПП" },
+        "653": { "name": "Стальсервис№1" },
+        "654": { "name": "Стальсервис№2" },
+        "684": { "name": "СТОММК-МЕТИЗ" },
+        "1684": { "name": "СТОММК-МЕТИЗ_" },
+        "130": { "name": "СЦ" },
+        "202": { "name": "ТЭЦ" },
+        "14": { "name": "УКиИ" },
+        "406": { "name": "УПП" },
+        "228": { "name": "Управление" },
+        "32": { "name": "УПЦ" },
+        "666": { "name": "УРОМОДЦ" },
+        "683": { "name": "Участок химводоподготовки" },
+        "207": { "name": "ЦВС" },
+        "662": { "name": "Цех вентиляции" },
+        "10": { "name": "ЦПАШ" },
+        "682": { "name": "ЦРКП" },
+        "673": { "name": "ЦРМО-4" },
+        "672": { "name": "ЦРМО-9" },
+        "674": { "name": "ЦРМП" },
+        "667": { "name": "ЦРЭМЦ" },
+        "663": { "name": "ЦРЭО" },
+        "37": { "name": "ЦУПХП" },
+        "201": { "name": "ЦЭС" },
+        "9": { "name": "Шлаксервис" },
+        "659": { "name": "Энергосервис" },
+        "183": { "name": "Энергоцех" },
+        "665": { "name": "ЭРЦ" },
+        "71": { "name": "ЭСПЦ" }
+    },
+
+    "dep": {
+
+        "1": { "name": "РСЦ" },
+        "2": { "name": "ЦРЭО" },
+        "3": { "name": "КРМЦ-2" }
+    },
+    "masters": {
+        "1": "Аманжулов Н.А.",
+        "2": "Наумов С.А.",
+        "3": "Шиллер С.Р.",
+        "4": "Миндияров Н.А.",
+        "5": "Ершов Е.Ю.",
+        "6": "Сальников Е.Н.",
+        "7": "Шибин В.Н.",
+        "8": "Гайфуллин В.Г.",
+        "9": "Метелев В.Г.",
+        "10": "Мартынов С.А.",
+        "11": "Буликбаев Р.Б.",
+        "12": "Волков П. А.",
+        "13": "Грицай А. Н.",
+        "14": "Киселёв С.Н.",
+        "15": "Минаков О. Н.",
+        "16": "Коротаев Е.Ю.",
+        "17": "Никифорова Н.А.",
+        "18": "Лукманов Д. А.",
+        "19": "Сагитов М. М.",
+        "20": "Варфоломеев А. И.",
+        "21": "Добрынин И. А."
+
+    }
+}

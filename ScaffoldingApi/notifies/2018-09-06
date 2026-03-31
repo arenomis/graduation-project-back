@@ -1,0 +1,139 @@
+
+
+08-09-19
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-14-40
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-15-33
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-15-39
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-19-42
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"144"},"to":"/topics/2","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-20-33
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-20-39
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+08-25-54
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-09-19
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-10-59
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-13-37
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-15-18
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-16-58
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-18-48
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-49-22
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-49-22
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-52-20
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-53-06
+APIшечка		{"notification":{"title":"APIшечка","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"38"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+10-57-25
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-56-18
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+11-57-58
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-01-18
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-02-58
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-19-51
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-26-35
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-31-35
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-52-17
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-52-58
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+12-59-00
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-00-30
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-02-12
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-04-05
+Оповещения Мониторинга		{"notification":{"title":"Оповещения Мониторинга","body":"Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"123"},"to":"/topics/1","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-04-10
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-05-51
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-19-57
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-21-26
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-23-00
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-27-03
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-29-31
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-30-08
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-33-40
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-34-11
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-38-45
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-40-01
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-40-16
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
+
+13-41-36
+984		{"notification":{"title":"984","body":"К.А. Копылов123 : Новое сообщение!","sound":"default","click_action":"FCM_PLUGIN_ACTIVITY","icon":"fcm_push_icon"},"data":{"chat_id":"153"},"to":"/topics/64","priority":"high","restricted_package_name":"ru.usc.chat"}
